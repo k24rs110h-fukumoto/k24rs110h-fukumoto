@@ -7,12 +7,15 @@
 ## Portfolio
 
 - [Web Portfolio](https://web-portfolio-h-fukumoto.vercel.app/)
+
 プロフィールや制作物、研究内容を画面画像とともにまとめたWebサイトです。
 
 - [Projects Organization](https://github.com/haruto-fukumoto-projects)
+
 Webアプリ、iOSアプリ、Unityゲームなどのソースコードを、作品ごとのリポジトリに分けて公開しています。
 
 - [Portfolio Repository](https://github.com/k24rs110h-fukumoto/haruto-fukumoto-portfolio)
+
 Webポートフォリオや制作物一覧へのリンクをまとめた、GitHub上の案内用リポジトリです。
 
 ## Main Skills
